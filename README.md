@@ -14,8 +14,6 @@ My background combines rigorous quantitative analysis with a strong interest in 
 
 ![MATLAB](https://img.shields.io/badge/MATLAB-%23D14D28.svg?style=for-the-badge&logo=mathworks&logoColor=white)
 
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
-
 ![Atlas.ti](https://img.shields.io/badge/Atlas.ti-F7931E?style=for-the-badge&logoColor=white)
 
 ![LimeSurvey](https://img.shields.io/badge/LimeSurvey-32CD32?style=for-the-badge&logoColor=white)
