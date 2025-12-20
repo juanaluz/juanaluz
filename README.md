@@ -9,15 +9,14 @@ My background combines rigorous quantitative analysis with a strong interest in 
 ## My tech stack for research, quantitative and qualitative analysis
 
 ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-
 ![R](https://img.shields.io/badge/r-%23276DC3.svg?style=for-the-badge&logo=r&logoColor=white)
-
 ![MATLAB](https://img.shields.io/badge/MATLAB-%23D14D28.svg?style=for-the-badge&logo=mathworks&logoColor=white)
+![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
+![LaTeX](https://img.shields.io/badge/latex-%23008080.svg?style=for-the-badge&logo=latex&logoColor=white)
 
 ![Atlas.ti](https://img.shields.io/badge/Atlas.ti-F7931E?style=for-the-badge&logoColor=white)
-
 ![LimeSurvey](https://img.shields.io/badge/LimeSurvey-32CD32?style=for-the-badge&logoColor=white)
-
+![Tidyverse](https://img.shields.io/badge/Tidyverse-PACKAGES-blue?style=for-the-badge&logo=R&logoColor=white)
 ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
 
 ---
