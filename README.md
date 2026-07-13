@@ -1,8 +1,8 @@
 # Hi there, I'm Juana Luz Carbajal 👋
 
-I am a psychology student and **CIN Scholar** (National Interuniversity Council) working on my undergraduate thesis in cognitive science. My work involves experimental research on decision-making, focusing on behavioral data collection and analysis in tasks grounded in reinforcement learning paradigms.
+I am an incoming MSc Social Data Science student at the University of Copenhagen, bridging the gap between behavioral science and advanced analytics. With a foundational background in psychology and cognitive science, I specialize in understanding human decision-making through a quantitative lens.
 
-My background combines rigorous quantitative analysis with a strong interest in behavioral economics, cognitive science and mixed methods. I am building my portfolio to to bridge the gap between behavioral science, data-driven decision-making and applied analytics.
+Recently, as a CIN Scholar (National Interuniversity Council), I completed my undergraduate thesis focusing on experimental research and behavioral data analysis grounded in reinforcement learning paradigms. My skill set combines rigorous statistical modeling, experimental design, and programming, driven by a strong interest in behavioral economics and mixed methods. I am actively building my portfolio to translate human behavior into data-driven solutions, with a focus on Quantitative UX Research and Consumer Insights.
 
 ---
 
@@ -39,6 +39,6 @@ An epidemiological analysis of behavioral and sociodemographic risk factors asso
 
 ## Connect with me
 
-**Location:** Argentina
+**Location:** Copenhagen, Denmark
 
 [![LinkedIn](https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/juanaluz)
