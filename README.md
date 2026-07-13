@@ -2,7 +2,7 @@
 
 I am an incoming MSc Social Data Science student at the University of Copenhagen, bridging the gap between behavioral science and advanced analytics. With a foundational background in psychology and cognitive science, I specialize in understanding human decision-making through a quantitative lens.
 
-Recently, as a CIN Scholar (National Interuniversity Council), I completed my undergraduate thesis focusing on experimental research and behavioral data analysis grounded in reinforcement learning paradigms. My skill set combines rigorous statistical modeling, experimental design, and programming, driven by a strong interest in behavioral economics and mixed methods. I am actively building my portfolio to translate human behavior into data-driven solutions, with a focus on Quantitative UX Research and Consumer Insights.
+I completed my undergraduate thesis focusing on experimental research and behavioral data analysis grounded in reinforcement learning paradigms. My skill set combines rigorous statistical modeling, experimental design, and programming, driven by a strong interest in behavioral economics and mixed methods. I am actively building my portfolio to translate human behavior into data-driven solutions, with a focus on Quantitative UX Research and Consumer Insights.
 
 ---
 
